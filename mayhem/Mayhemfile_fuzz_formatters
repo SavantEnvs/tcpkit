@@ -1,0 +1,9 @@
+project: savantenvs/tcpkit
+target: fuzz_formatters
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_formatters/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_formatters
+    libfuzzer: true
+    timeout: 10
